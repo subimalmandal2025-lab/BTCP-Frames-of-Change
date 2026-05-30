@@ -14,10 +14,20 @@ body{
   text-align:center;
 }
 
-header{
-  background:#234;
+ header{
+  background:
+  linear-gradient(
+    rgba(15,23,42,0.75),
+    rgba(15,23,42,0.75)
+  ),
+  url('https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1600&q=80');
+
+  background-size:cover;
+  background-position:center;
+
   color:white;
-  padding:60px 20px;
+  padding:120px 20px;
+}
 }
 
 h1{
